@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-gym-black: #050505;
+  --color-gym-void: #0c0c0c;
+  --color-gym-card: #111111;
+  --color-gym-border: #1f1f1f;
+  --color-gym-muted: #737373;
+  --color-lime: #c8ff2d;
+  --color-lime-hot: #e8ff5c;
+  --color-lime-dim: #7a9918;
+  --font-display: 'Bebas Neue', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    font-family: var(--font-sans);
+    background: var(--color-gym-black);
+    color: #fafafa;
+    letter-spacing: 0.01em;
+  }
+
+  #root {
+    min-height: 100dvh;
+  }
+}
+
+@utility touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-gym-border) transparent;
+}
